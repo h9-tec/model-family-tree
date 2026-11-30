@@ -31,7 +31,7 @@
 <text class="lbl" x="207.8" y="400" text-anchor="middle">25-08</text>
 <rect x="185.9" y="313.6" width="7.3" height="66.4" fill="#4C78A8"/>
 <rect x="193.2" y="379.4" width="7.3" height="0.6" fill="#F58518"/>
-<rect x="200.5" y="307.5" width="7.3" height="72.5" fill="#54A24B"/>
+<rect x="200.5" y="307.6" width="7.3" height="72.4" fill="#54A24B"/>
 <rect x="207.8" y="261.3" width="7.3" height="118.7" fill="#E45756"/>
 <rect x="215.1" y="374.0" width="7.3" height="6.0" fill="#72B7B2"/>
 <rect x="222.4" y="357.0" width="7.3" height="23.0" fill="#B279A2"/>
@@ -87,10 +87,10 @@
 <text class="lbl" x="616.7" y="400" text-anchor="middle">26-04</text>
 <rect x="594.8" y="285.2" width="7.3" height="94.8" fill="#4C78A8"/>
 <rect x="602.1" y="379.7" width="7.3" height="0.3" fill="#F58518"/>
-<rect x="609.4" y="272.2" width="7.3" height="107.8" fill="#54A24B"/>
+<rect x="609.4" y="272.3" width="7.3" height="107.7" fill="#54A24B"/>
 <rect x="616.7" y="374.5" width="7.3" height="5.5" fill="#E45756"/>
 <rect x="624.0" y="377.5" width="7.3" height="2.5" fill="#72B7B2"/>
-<rect x="631.3" y="362.3" width="7.3" height="17.7" fill="#B279A2"/>
+<rect x="631.3" y="362.4" width="7.3" height="17.6" fill="#B279A2"/>
 <text class="lbl" x="667.8" y="400" text-anchor="middle">26-05</text>
 <rect x="645.9" y="278.2" width="7.3" height="101.8" fill="#4C78A8"/>
 <rect x="653.2" y="379.6" width="7.3" height="0.4" fill="#F58518"/>
@@ -101,7 +101,7 @@
 <text class="lbl" x="718.9" y="400" text-anchor="middle">26-06</text>
 <rect x="697.0" y="285.9" width="7.3" height="94.1" fill="#4C78A8"/>
 <rect x="704.3" y="379.9" width="7.3" height="0.1" fill="#F58518"/>
-<rect x="711.6" y="303.9" width="7.3" height="76.1" fill="#54A24B"/>
+<rect x="711.6" y="303.8" width="7.3" height="76.2" fill="#54A24B"/>
 <rect x="718.9" y="353.3" width="7.3" height="26.7" fill="#E45756"/>
 <rect x="726.2" y="378.9" width="7.3" height="1.1" fill="#72B7B2"/>
 <rect x="733.5" y="361.8" width="7.3" height="18.2" fill="#B279A2"/>
@@ -115,7 +115,7 @@
 <text class="lbl" x="821.1" y="400" text-anchor="middle">26-08</text>
 <rect x="799.2" y="292.7" width="7.3" height="87.3" fill="#4C78A8"/>
 <rect x="806.5" y="380.0" width="7.3" height="0.0" fill="#F58518"/>
-<rect x="813.8" y="259.4" width="7.3" height="120.6" fill="#54A24B"/>
+<rect x="813.8" y="259.5" width="7.3" height="120.5" fill="#54A24B"/>
 <rect x="821.1" y="377.5" width="7.3" height="2.5" fill="#E45756"/>
 <rect x="828.4" y="379.4" width="7.3" height="0.6" fill="#72B7B2"/>
 <rect x="835.7" y="370.8" width="7.3" height="9.2" fill="#B279A2"/>
@@ -129,17 +129,17 @@
 <text class="lbl" x="923.3" y="400" text-anchor="middle">26-10</text>
 <rect x="901.4" y="286.1" width="7.3" height="93.9" fill="#4C78A8"/>
 <rect x="908.7" y="379.8" width="7.3" height="0.2" fill="#F58518"/>
-<rect x="916.0" y="244.1" width="7.3" height="135.9" fill="#54A24B"/>
+<rect x="916.0" y="244.2" width="7.3" height="135.8" fill="#54A24B"/>
 <rect x="923.3" y="376.1" width="7.3" height="3.9" fill="#E45756"/>
 <rect x="930.6" y="379.1" width="7.3" height="0.9" fill="#72B7B2"/>
 <rect x="937.9" y="369.6" width="7.3" height="10.4" fill="#B279A2"/>
 <text class="lbl" x="974.4" y="400" text-anchor="middle">26-11</text>
-<rect x="952.5" y="279.7" width="7.3" height="100.3" fill="#4C78A8"/>
+<rect x="952.5" y="275.9" width="7.3" height="104.1" fill="#4C78A8"/>
 <rect x="959.8" y="379.8" width="7.3" height="0.2" fill="#F58518"/>
-<rect x="967.1" y="266.4" width="7.3" height="113.6" fill="#54A24B"/>
-<rect x="974.4" y="378.2" width="7.3" height="1.8" fill="#E45756"/>
+<rect x="967.1" y="259.9" width="7.3" height="120.1" fill="#54A24B"/>
+<rect x="974.4" y="377.9" width="7.3" height="2.1" fill="#E45756"/>
 <rect x="981.7" y="379.1" width="7.3" height="0.9" fill="#72B7B2"/>
-<rect x="989.0" y="370.8" width="7.3" height="9.2" fill="#B279A2"/>
+<rect x="989.0" y="370.4" width="7.3" height="9.6" fill="#B279A2"/>
 <rect x="1014" y="57" width="14" height="14" rx="3" fill="#4C78A8"/>
 <text class="lbl" x="1034" y="68">Qwen2.5</text>
 <rect x="1014" y="81" width="14" height="14" rx="3" fill="#F58518"/>
