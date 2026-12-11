@@ -1,53 +1,53 @@
 # Open Model Family Tree
 
-> The ancestry of every model on the Hugging Face Hub, rebuilt nightly from declared base_model metadata. Generated 2026-12-10 from the 2026-12-10 Hub dump.
+> The ancestry of every model on the Hugging Face Hub, rebuilt nightly from declared base_model metadata. Generated 2026-12-11 from the 2026-12-11 Hub dump.
 
-- 3,312,486 models tracked, 969,881 declare a base model, 1,002,298 parent links, 97,118 models have descendants.
+- 3,315,918 models tracked, 971,947 declare a base model, 1,004,377 parent links, 97,345 models have descendants.
 - Counts are unique descendants (finetunes, adapters, quantizations, merges), each counted once.
 
 ## Most-descended base models (all time)
-1. black-forest-labs/FLUX.1-dev: 43,677 descendants (214 in the last 90 days)
+1. black-forest-labs/FLUX.1-dev: 43,674 descendants (210 in the last 90 days)
 2. Qwen/Qwen1.5-0.5B: 32,561 descendants (0 in the last 90 days)
 3. Qwen/Qwen1.5-1.8B: 30,658 descendants (2 in the last 90 days)
 4. google/gemma-2b: 24,119 descendants (8 in the last 90 days)
-5. Qwen/Qwen2.5-7B: 23,833 descendants (2,820 in the last 90 days)
-6. meta-llama/Llama-3.1-8B: 21,851 descendants (1,369 in the last 90 days)
-7. meta-llama/Llama-3.1-8B-Instruct: 15,413 descendants (1,072 in the last 90 days)
-8. Qwen/Qwen2.5-7B-Instruct: 15,344 descendants (2,057 in the last 90 days)
-9. distilbert/distilbert-base-uncased: 13,996 descendants (782 in the last 90 days)
-10. Qwen/Qwen2.5-1.5B: 12,074 descendants (2,132 in the last 90 days)
-11. Qwen/Qwen3-4B-Instruct-2507: 11,718 descendants (1,681 in the last 90 days)
-12. stabilityai/stable-diffusion-xl-base-1.0: 11,657 descendants (299 in the last 90 days)
+5. Qwen/Qwen2.5-7B: 23,850 descendants (2,827 in the last 90 days)
+6. meta-llama/Llama-3.1-8B: 21,861 descendants (1,368 in the last 90 days)
+7. meta-llama/Llama-3.1-8B-Instruct: 15,422 descendants (1,074 in the last 90 days)
+8. Qwen/Qwen2.5-7B-Instruct: 15,348 descendants (2,055 in the last 90 days)
+9. distilbert/distilbert-base-uncased: 14,011 descendants (786 in the last 90 days)
+10. Qwen/Qwen2.5-1.5B: 12,149 descendants (2,184 in the last 90 days)
+11. Qwen/Qwen3-4B-Instruct-2507: 11,738 descendants (1,680 in the last 90 days)
+12. stabilityai/stable-diffusion-xl-base-1.0: 11,658 descendants (299 in the last 90 days)
 13. mistralai/Mistral-7B-v0.1: 11,407 descendants (90 in the last 90 days)
-14. Qwen/Qwen3-8B-Base: 10,800 descendants (2,243 in the last 90 days)
-15. HuggingFaceTB/SmolLM2-360M: 10,411 descendants (1,459 in the last 90 days)
-16. Qwen/Qwen2.5-0.5B: 10,356 descendants (1,348 in the last 90 days)
-17. meta-llama/Meta-Llama-3-8B: 10,221 descendants (87 in the last 90 days)
-18. HuggingFaceTB/SmolLM2-360M-Instruct: 9,927 descendants (1,414 in the last 90 days)
+14. Qwen/Qwen3-8B-Base: 10,815 descendants (2,252 in the last 90 days)
+15. HuggingFaceTB/SmolLM2-360M: 10,424 descendants (1,459 in the last 90 days)
+16. Qwen/Qwen2.5-0.5B: 10,393 descendants (1,381 in the last 90 days)
+17. meta-llama/Meta-Llama-3-8B: 10,221 descendants (84 in the last 90 days)
+18. HuggingFaceTB/SmolLM2-360M-Instruct: 9,938 descendants (1,412 in the last 90 days)
 19. google/gemma-7b: 9,863 descendants (10 in the last 90 days)
-20. HuggingFaceTB/SmolVLM-500M-Instruct: 9,126 descendants (1,245 in the last 90 days)
-21. Qwen/Qwen2.5-3B: 9,038 descendants (1,195 in the last 90 days)
-22. HuggingFaceTB/SmolVLM2-500M-Video-Instruct: 9,022 descendants (1,227 in the last 90 days)
-23. lerobot/smolvla_base: 8,871 descendants (1,199 in the last 90 days)
-24. Qwen/Qwen3-8B: 8,744 descendants (1,549 in the last 90 days)
-25. Qwen/Qwen3.5-9B-Base: 8,347 descendants (3,980 in the last 90 days)
+20. HuggingFaceTB/SmolVLM-500M-Instruct: 9,134 descendants (1,240 in the last 90 days)
+21. Qwen/Qwen2.5-3B: 9,054 descendants (1,192 in the last 90 days)
+22. HuggingFaceTB/SmolVLM2-500M-Video-Instruct: 9,030 descendants (1,222 in the last 90 days)
+23. lerobot/smolvla_base: 8,878 descendants (1,193 in the last 90 days)
+24. Qwen/Qwen3-8B: 8,758 descendants (1,560 in the last 90 days)
+25. Qwen/Qwen3.5-9B-Base: 8,404 descendants (4,012 in the last 90 days)
 
 ## Families
-1. Qwen2.5: 74,119 descendants across 725 roots
+1. Qwen2.5: 74,277 descendants across 724 roots
 2. Qwen1.5: 71,035 descendants across 46 roots
-3. Qwen3: 60,285 descendants across 692 roots
-4. FLUX.1: 44,143 descendants across 16 roots
-5. Gemma 1: 37,085 descendants across 185 roots
-6. Mistral: 36,540 descendants across 591 roots
-7. Llama 3.1: 28,472 descendants across 236 roots
-8. Qwen3.5: 27,958 descendants across 175 roots
+3. Qwen3: 60,402 descendants across 692 roots
+4. FLUX.1: 44,141 descendants across 16 roots
+5. Gemma 1: 37,086 descendants across 185 roots
+6. Mistral: 36,532 descendants across 591 roots
+7. Llama 3.1: 28,483 descendants across 236 roots
+8. Qwen3.5: 28,211 descendants across 175 roots
 9. Llama 3: 24,187 descendants across 551 roots
-10. BERT: 23,839 descendants across 309 roots
-11. Llama 3.2: 21,801 descendants across 513 roots
-12. Gemma 3: 18,959 descendants across 151 roots
-13. Stable Diffusion: 18,234 descendants across 31 roots
-14. Whisper: 16,504 descendants across 213 roots
-15. DistilBERT: 15,622 descendants across 81 roots
+10. BERT: 23,848 descendants across 309 roots
+11. Llama 3.2: 21,846 descendants across 513 roots
+12. Gemma 3: 19,000 descendants across 151 roots
+13. Stable Diffusion: 18,237 descendants across 31 roots
+14. Whisper: 16,528 descendants across 212 roots
+15. DistilBERT: 15,638 descendants across 81 roots
 
 ## Files
 - dist/leaderboard.json: top 500 models (all time, 90 days, finetune-only), families, orgs
