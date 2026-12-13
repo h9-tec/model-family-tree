@@ -38,7 +38,7 @@
 <text class="lbl" x="258.9" y="400" text-anchor="middle">25-10</text>
 <rect x="237.0" y="336.0" width="7.3" height="44.0" fill="#4C78A8"/>
 <rect x="244.3" y="379.5" width="7.3" height="0.5" fill="#F58518"/>
-<rect x="251.6" y="316.5" width="7.3" height="63.5" fill="#54A24B"/>
+<rect x="251.6" y="316.6" width="7.3" height="63.4" fill="#54A24B"/>
 <rect x="258.9" y="353.1" width="7.3" height="26.9" fill="#E45756"/>
 <rect x="266.2" y="377.2" width="7.3" height="2.8" fill="#72B7B2"/>
 <rect x="273.5" y="355.2" width="7.3" height="24.8" fill="#B279A2"/>
@@ -66,12 +66,12 @@
 <text class="lbl" x="463.3" y="400" text-anchor="middle">26-02</text>
 <rect x="441.4" y="295.3" width="7.3" height="84.7" fill="#4C78A8"/>
 <rect x="448.7" y="379.9" width="7.3" height="0.1" fill="#F58518"/>
-<rect x="456.0" y="112.3" width="7.3" height="267.7" fill="#54A24B"/>
+<rect x="456.0" y="112.4" width="7.3" height="267.6" fill="#54A24B"/>
 <rect x="463.3" y="375.1" width="7.3" height="4.9" fill="#E45756"/>
 <rect x="470.6" y="377.8" width="7.3" height="2.2" fill="#72B7B2"/>
 <rect x="477.9" y="360.4" width="7.3" height="19.6" fill="#B279A2"/>
 <text class="lbl" x="514.4" y="400" text-anchor="middle">26-03</text>
-<rect x="492.5" y="302.3" width="7.3" height="77.7" fill="#4C78A8"/>
+<rect x="492.5" y="302.2" width="7.3" height="77.8" fill="#4C78A8"/>
 <rect x="499.8" y="379.9" width="7.3" height="0.1" fill="#F58518"/>
 <rect x="507.1" y="232.7" width="7.3" height="147.3" fill="#54A24B"/>
 <rect x="514.4" y="374.0" width="7.3" height="6.0" fill="#E45756"/>
@@ -101,7 +101,7 @@
 <text class="lbl" x="718.9" y="400" text-anchor="middle">26-07</text>
 <rect x="697.0" y="232.9" width="7.3" height="147.1" fill="#4C78A8"/>
 <rect x="704.3" y="379.7" width="7.3" height="0.3" fill="#F58518"/>
-<rect x="711.6" y="274.1" width="7.3" height="105.9" fill="#54A24B"/>
+<rect x="711.6" y="274.0" width="7.3" height="106.0" fill="#54A24B"/>
 <rect x="718.9" y="376.1" width="7.3" height="3.9" fill="#E45756"/>
 <rect x="726.2" y="379.3" width="7.3" height="0.7" fill="#72B7B2"/>
 <rect x="733.5" y="367.4" width="7.3" height="12.6" fill="#B279A2"/>
@@ -134,12 +134,12 @@
 <rect x="930.6" y="379.2" width="7.3" height="0.8" fill="#72B7B2"/>
 <rect x="937.9" y="370.2" width="7.3" height="9.8" fill="#B279A2"/>
 <text class="lbl" x="974.4" y="400" text-anchor="middle">26-12</text>
-<rect x="952.5" y="340.7" width="7.3" height="39.3" fill="#4C78A8"/>
+<rect x="952.5" y="337.6" width="7.3" height="42.4" fill="#4C78A8"/>
 <rect x="959.8" y="379.9" width="7.3" height="0.1" fill="#F58518"/>
-<rect x="967.1" y="324.5" width="7.3" height="55.5" fill="#54A24B"/>
+<rect x="967.1" y="319.2" width="7.3" height="60.8" fill="#54A24B"/>
 <rect x="974.4" y="379.3" width="7.3" height="0.7" fill="#E45756"/>
 <rect x="981.7" y="379.8" width="7.3" height="0.2" fill="#72B7B2"/>
-<rect x="989.0" y="376.8" width="7.3" height="3.2" fill="#B279A2"/>
+<rect x="989.0" y="376.4" width="7.3" height="3.6" fill="#B279A2"/>
 <rect x="1014" y="57" width="14" height="14" rx="3" fill="#4C78A8"/>
 <text class="lbl" x="1034" y="68">Qwen2.5</text>
 <rect x="1014" y="81" width="14" height="14" rx="3" fill="#F58518"/>
