@@ -2,23 +2,23 @@
 
 <a href="https://h9-tec.github.io/model-family-tree/galaxy.html"><img src="assets/galaxy.jpg" alt="The Model Galaxy: every Hugging Face model with an ancestor or a descendant, as one zoomable map. Families are clusters, base models are stars, derivatives are the dots around them." width="100%"/></a>
 
-**[Fly through the Model Galaxy →](https://h9-tec.github.io/model-family-tree/galaxy.html)** · 1,034,987 models in one zoomable WebGL map · **[Explorer →](https://h9-tec.github.io/model-family-tree/)** · search any model, walk its pedigree, share a link.
+**[Fly through the Model Galaxy →](https://h9-tec.github.io/model-family-tree/galaxy.html)** · 1,036,777 models in one zoomable WebGL map · **[Explorer →](https://h9-tec.github.io/model-family-tree/)** · search any model, walk its pedigree, share a link.
 
 # Open Model Family Tree
 
 **Every model on the Hugging Face Hub, its ancestry, and a leaderboard of the base models the ecosystem actually builds on. Rebuilt nightly.**
 
-![Models](https://img.shields.io/badge/models-3337k-0A7E8C)
-![Links](https://img.shields.io/badge/parent%20links-1018k-0A7E8C)
-![Updated](https://img.shields.io/badge/updated-2026--12--18-555)
+![Models](https://img.shields.io/badge/models-3340k-0A7E8C)
+![Links](https://img.shields.io/badge/parent%20links-1020k-0A7E8C)
+![Updated](https://img.shields.io/badge/updated-2026--12--19-555)
 [![Stars](https://img.shields.io/github/stars/h9-tec/model-family-tree?style=flat)](https://github.com/h9-tec/model-family-tree/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 </div>
 
-**3,337,077** models · **986,020** declare a base model (30%) · **1,018,669** parent links · **98,665** models have descendants · **48,926** roots in **26,256** families
+**3,340,505** models · **986,958** declare a base model (30%) · **1,020,409** parent links · **98,797** models have descendants · **48,995** roots in **26,286** families
 
-The most built-on model on the Hub is **[black-forest-labs/FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev)** with **43,673** descendants. In the last 90 days it is **[Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)** with **5,301** new ones. The biggest family is **Qwen2.5** (74,975).
+The most built-on model on the Hub is **[black-forest-labs/FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev)** with **43,673** descendants. In the last 90 days it is **[Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)** with **5,275** new ones. The biggest family is **Qwen2.5** (75,128).
 
 ## Install into your agent
 
@@ -44,9 +44,9 @@ Tools: `lineage(id)`, `children(id)`, `leaderboard(kind)`, `family(name)`, `sear
 
 | | |
 |---|---|
-| **[Galaxy](https://h9-tec.github.io/model-family-tree/galaxy.html)** | Every model that has an ancestor or a descendant (1,034,987 points) in one WebGL map. Families are circle-packed clusters, base models are stars, each derivative is a dot colored by relation and sized by downloads. Scroll to zoom from the whole Hub down to one model, click any dot. |
+| **[Galaxy](https://h9-tec.github.io/model-family-tree/galaxy.html)** | Every model that has an ancestor or a descendant (1,036,777 points) in one WebGL map. Families are circle-packed clusters, base models are stars, each derivative is a dot colored by relation and sized by downloads. Scroll to zoom from the whole Hub down to one model, click any dot. |
 | **[Explorer](https://h9-tec.github.io/model-family-tree/)** | Type any model id. Its pedigree is drawn as a radial tree: every ancestor path fans out to the left (merges show all parents), the most downloaded descendants to the right, unfoldable level by level, live from the Hub. |
-| **[Leaderboard](https://h9-tec.github.io/model-family-tree/#board:all)** | All 98,665 models with descendants, sortable and filterable, plus the curated views below. |
+| **[Leaderboard](https://h9-tec.github.io/model-family-tree/#board:all)** | All 98,797 models with descendants, sortable and filterable, plus the curated views below. |
 
 <a href="assets/families.svg"><img src="assets/families.svg" alt="Cumulative descendants per model family over the last 24 months" width="100%"/></a>
 
@@ -56,31 +56,31 @@ Unique descendants of every kind: finetunes, adapters (LoRA), quantizations and 
 
 | # | Model | Descendants | Direct | Last 90d | Finetune / adapter / quantized / merge | Family |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [black-forest-labs/FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) | 43,673 | 43,394 | 198 | 697 / 42,822 / 138 / 16 | FLUX.1 |
+| 1 | [black-forest-labs/FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) | 43,673 | 43,394 | 197 | 697 / 42,822 / 138 / 16 | FLUX.1 |
 | 2 | [Qwen/Qwen1.5-0.5B](https://huggingface.co/Qwen/Qwen1.5-0.5B) | 32,560 | 32,532 | 0 | 39 / 32,474 / 45 / 2 | Qwen1.5 |
 | 3 | [Qwen/Qwen1.5-1.8B](https://huggingface.co/Qwen/Qwen1.5-1.8B) | 30,657 | 30,627 | 2 | 36 / 30,590 / 29 / 2 | Qwen1.5 |
-| 4 | [google/gemma-2b](https://huggingface.co/google/gemma-2b) | 24,119 | 24,039 | 7 | 312 / 23,706 / 90 / 11 | Gemma 1 |
-| 5 | [Qwen/Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B) | 24,064 | 2,047 | 2,830 | 12,788 / 7,201 / 3,583 / 492 | Qwen2.5 |
-| 6 | [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B) | 21,901 | 3,242 | 1,391 | 9,578 / 6,290 / 5,201 / 832 | Llama 3.1 |
-| 7 | [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | 15,463 | 7,202 | 2,035 | 9,158 / 4,240 / 1,728 / 337 | Qwen2.5 |
-| 8 | [meta-llama/Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | 15,460 | 7,572 | 1,112 | 6,914 / 4,212 / 3,636 / 698 | Llama 3.1 |
-| 9 | [distilbert/distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) | 14,044 | 13,658 | 750 | 13,459 / 414 / 170 / 1 | DistilBERT |
-| 10 | [Qwen/Qwen2.5-1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B) | 12,358 | 1,128 | 2,292 | 5,567 / 4,633 / 2,001 / 157 | Qwen2.5 |
-| 11 | [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) | 12,004 | 9,548 | 1,822 | 3,898 / 6,776 / 1,244 / 86 | Qwen3 |
-| 12 | [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) | 11,664 | 11,178 | 292 | 1,433 / 10,119 / 58 / 54 | Stable Diffusion |
-| 13 | [mistralai/Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) | 11,412 | 3,782 | 86 | 2,994 / 5,187 / 2,074 / 1,142 | Mistral |
-| 14 | [Qwen/Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base) | 10,940 | 977 | 2,295 | 5,503 / 3,313 / 2,045 / 78 | Qwen3 |
-| 15 | [HuggingFaceTB/SmolLM2-360M](https://huggingface.co/HuggingFaceTB/SmolLM2-360M) | 10,511 | 219 | 1,390 | 9,424 / 687 / 395 / 5 | SmolLM2 |
-| 16 | [Qwen/Qwen2.5-0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B) | 10,485 | 1,560 | 1,441 | 6,308 / 2,641 / 1,477 / 59 | Qwen2.5 |
-| 17 | [meta-llama/Meta-Llama-3-8B](https://huggingface.co/meta-llama/Meta-Llama-3-8B) | 10,241 | 1,740 | 96 | 4,215 / 2,078 / 2,974 / 974 | Llama 3 |
-| 18 | [HuggingFaceTB/SmolLM2-360M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct) | 10,023 | 472 | 1,345 | 9,248 / 451 / 319 / 5 | SmolLM2 |
+| 4 | [google/gemma-2b](https://huggingface.co/google/gemma-2b) | 24,122 | 24,042 | 10 | 312 / 23,706 / 93 / 11 | Gemma 1 |
+| 5 | [Qwen/Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B) | 24,097 | 2,038 | 2,844 | 12,811 / 7,204 / 3,588 / 492 | Qwen2.5 |
+| 6 | [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B) | 21,926 | 3,245 | 1,414 | 9,584 / 6,300 / 5,203 / 832 | Llama 3.1 |
+| 7 | [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | 15,495 | 7,213 | 2,054 | 9,184 / 4,242 / 1,730 / 337 | Qwen2.5 |
+| 8 | [meta-llama/Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | 15,484 | 7,596 | 1,133 | 6,920 / 4,222 / 3,637 / 698 | Llama 3.1 |
+| 9 | [distilbert/distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) | 14,053 | 13,667 | 751 | 13,464 / 415 / 173 / 1 | DistilBERT |
+| 10 | [Qwen/Qwen2.5-1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B) | 12,398 | 1,129 | 2,324 | 5,589 / 4,647 / 2,005 / 157 | Qwen2.5 |
+| 11 | [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) | 12,017 | 9,557 | 1,820 | 3,760 / 6,779 / 1,248 / 86 | Qwen3 |
+| 12 | [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) | 11,665 | 11,179 | 293 | 1,433 / 10,119 / 59 / 54 | Stable Diffusion |
+| 13 | [mistralai/Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) | 11,407 | 3,781 | 86 | 2,992 / 5,187 / 2,071 / 1,142 | Mistral |
+| 14 | [Qwen/Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base) | 10,955 | 978 | 2,302 | 5,472 / 3,320 / 2,054 / 78 | Qwen3 |
+| 15 | [Qwen/Qwen2.5-0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B) | 10,528 | 1,563 | 1,467 | 6,313 / 2,656 / 1,492 / 59 | Qwen2.5 |
+| 16 | [HuggingFaceTB/SmolLM2-360M](https://huggingface.co/HuggingFaceTB/SmolLM2-360M) | 10,522 | 220 | 1,390 | 9,431 / 689 / 397 / 5 | SmolLM2 |
+| 17 | [meta-llama/Meta-Llama-3-8B](https://huggingface.co/meta-llama/Meta-Llama-3-8B) | 10,235 | 1,734 | 90 | 4,209 / 2,078 / 2,974 / 974 | Llama 3 |
+| 18 | [HuggingFaceTB/SmolLM2-360M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct) | 10,033 | 475 | 1,344 | 9,255 / 452 / 321 / 5 | SmolLM2 |
 | 19 | [google/gemma-7b](https://huggingface.co/google/gemma-7b) | 9,863 | 9,589 | 10 | 461 / 9,296 / 98 / 8 | Gemma 1 |
-| 20 | [HuggingFaceTB/SmolVLM-500M-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct) | 9,198 | 96 | 1,166 | 8,948 / 181 / 69 / 0 | SmolLM2 |
-| 21 | [Qwen/Qwen2.5-3B](https://huggingface.co/Qwen/Qwen2.5-3B) | 9,174 | 1,166 | 1,228 | 4,124 / 3,373 / 1,615 / 62 | Qwen2.5 |
-| 22 | [HuggingFaceTB/SmolVLM2-500M-Video-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct) | 9,093 | 150 | 1,147 | 8,913 / 148 / 32 / 0 | SmolLM2 |
-| 23 | [lerobot/smolvla_base](https://huggingface.co/lerobot/smolvla_base) | 8,938 | 8,823 | 1,115 | 8,800 / 130 / 8 / 0 | SmolLM2 |
-| 24 | [Qwen/Qwen3.5-9B-Base](https://huggingface.co/Qwen/Qwen3.5-9B-Base) | 8,937 | 889 | 4,368 | 3,669 / 1,902 / 3,219 / 147 | Qwen3.5 |
-| 25 | [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | 8,854 | 5,811 | 1,594 | 4,023 / 3,053 / 1,703 / 74 | Qwen3 |
+| 20 | [HuggingFaceTB/SmolVLM-500M-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct) | 9,202 | 96 | 1,162 | 8,952 / 181 / 69 / 0 | SmolLM2 |
+| 21 | [Qwen/Qwen2.5-3B](https://huggingface.co/Qwen/Qwen2.5-3B) | 9,184 | 1,170 | 1,225 | 4,127 / 3,374 / 1,620 / 62 | Qwen2.5 |
+| 22 | [HuggingFaceTB/SmolVLM2-500M-Video-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct) | 9,097 | 150 | 1,144 | 8,917 / 148 / 32 / 0 | SmolLM2 |
+| 23 | [Qwen/Qwen3.5-9B-Base](https://huggingface.co/Qwen/Qwen3.5-9B-Base) | 9,011 | 891 | 4,423 | 3,685 / 1,924 / 3,245 / 147 | Qwen3.5 |
+| 24 | [lerobot/smolvla_base](https://huggingface.co/lerobot/smolvla_base) | 8,942 | 8,827 | 1,112 | 8,804 / 130 / 8 / 0 | SmolLM2 |
+| 25 | [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | 8,868 | 5,825 | 1,604 | 3,992 / 3,059 / 1,712 / 74 | Qwen3 |
 
 ## Hot right now: new descendants in the last 90 days
 
@@ -88,31 +88,31 @@ Unique descendants of every kind: finetunes, adapters (LoRA), quantizations and 
 
 | # | Model | Descendants | Direct | Last 90d | Finetune / adapter / quantized / merge | Family |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | 8,118 | 3,985 | 5,301 | 1,943 / 789 / 5,287 / 99 | Qwen3.8 |
-| 2 | [Qwen/Qwen3.5-4B-Base](https://huggingface.co/Qwen/Qwen3.5-4B-Base) | 8,375 | 752 | 5,112 | 3,519 / 2,239 / 2,547 / 70 | Qwen3.5 |
-| 3 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 4,376 | 2,572 | 4,376 | 875 / 299 / 3,131 / 71 | qwen4 |
-| 4 | [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) | 7,310 | 4,521 | 4,370 | 2,875 / 2,017 / 2,353 / 65 | Qwen3.5 |
-| 5 | [Qwen/Qwen3.5-9B-Base](https://huggingface.co/Qwen/Qwen3.5-9B-Base) | 8,937 | 889 | 4,368 | 3,669 / 1,902 / 3,219 / 147 | Qwen3.5 |
-| 6 | [Qwen/Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | 7,637 | 4,123 | 4,034 | 2,777 / 1,769 / 2,948 / 143 | Qwen3.5 |
-| 7 | [Qwen/Qwen3.5-0.8B-Base](https://huggingface.co/Qwen/Qwen3.5-0.8B-Base) | 4,778 | 390 | 3,138 | 2,073 / 1,241 / 1,450 / 14 | Qwen3.5 |
-| 8 | [Qwen/Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B) | 24,064 | 2,047 | 2,830 | 12,788 / 7,201 / 3,583 / 492 | Qwen2.5 |
-| 9 | [Qwen/Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B) | 4,121 | 2,750 | 2,703 | 1,786 / 1,126 / 1,197 / 12 | Qwen3.5 |
-| 10 | [Qwen/Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base) | 10,940 | 977 | 2,295 | 5,503 / 3,313 / 2,045 / 78 | Qwen3 |
-| 11 | [Qwen/Qwen2.5-1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B) | 12,358 | 1,128 | 2,292 | 5,567 / 4,633 / 2,001 / 157 | Qwen2.5 |
-| 12 | [Qwen/Qwen3.5-2B-Base](https://huggingface.co/Qwen/Qwen3.5-2B-Base) | 3,726 | 261 | 2,125 | 1,582 / 1,012 / 1,122 / 10 | Qwen3.5 |
-| 13 | [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | 15,463 | 7,202 | 2,035 | 9,158 / 4,240 / 1,728 / 337 | Qwen2.5 |
-| 14 | [Qwen/Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) | 3,320 | 2,157 | 1,872 | 1,369 / 938 / 1,004 / 9 | Qwen3.5 |
-| 15 | [Qwen/Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base) | 7,553 | 1,080 | 1,824 | 4,137 / 1,305 / 2,055 / 56 | Qwen3 |
-| 16 | [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) | 12,004 | 9,548 | 1,822 | 3,898 / 6,776 / 1,244 / 86 | Qwen3 |
-| 17 | [Qwen/Qwen3-1.7B-Base](https://huggingface.co/Qwen/Qwen3-1.7B-Base) | 6,119 | 783 | 1,797 | 3,151 / 1,499 / 1,450 / 19 | Qwen3 |
-| 18 | [thinkingmachines/Inkling-2-Mini-Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base) | 1,715 | 24 | 1,715 | 360 / 333 / 1,009 / 12 | inkling-2 |
-| 19 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 1,691 | 1,134 | 1,691 | 353 / 328 / 997 / 12 | inkling-2 |
-| 20 | [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | 8,854 | 5,811 | 1,594 | 4,023 / 3,053 / 1,703 / 74 | Qwen3 |
-| 21 | [Qwen/Qwen3-4B-Base](https://huggingface.co/Qwen/Qwen3-4B-Base) | 7,599 | 857 | 1,543 | 3,827 / 1,904 / 1,784 / 84 | Qwen3 |
-| 22 | [Qwen/Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) | 6,846 | 4,788 | 1,508 | 3,100 / 2,605 / 1,032 / 109 | Qwen2.5 |
-| 23 | [google/gemma-4-E4B](https://huggingface.co/google/gemma-4-E4B) | 3,485 | 282 | 1,472 | 1,178 / 902 / 1,389 / 16 | Gemma 4 |
-| 24 | [Qwen/Qwen2.5-0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B) | 10,485 | 1,560 | 1,441 | 6,308 / 2,641 / 1,477 / 59 | Qwen2.5 |
-| 25 | [Qwen/Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) | 4,968 | 3,391 | 1,440 | 2,329 / 1,349 / 1,276 / 14 | Qwen3 |
+| 1 | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | 8,156 | 4,005 | 5,275 | 1,920 / 797 / 5,306 / 99 | Qwen3.8 |
+| 2 | [Qwen/Qwen3.5-4B-Base](https://huggingface.co/Qwen/Qwen3.5-4B-Base) | 8,461 | 754 | 5,179 | 3,526 / 2,286 / 2,567 / 70 | Qwen3.5 |
+| 3 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 4,486 | 2,631 | 4,486 | 892 / 311 / 3,208 / 71 | qwen4 |
+| 4 | [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) | 7,389 | 4,580 | 4,434 | 2,877 / 2,064 / 2,371 / 65 | Qwen3.5 |
+| 5 | [Qwen/Qwen3.5-9B-Base](https://huggingface.co/Qwen/Qwen3.5-9B-Base) | 9,011 | 891 | 4,423 | 3,685 / 1,924 / 3,245 / 147 | Qwen3.5 |
+| 6 | [Qwen/Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | 7,709 | 4,167 | 4,090 | 2,790 / 1,791 / 2,975 / 143 | Qwen3.5 |
+| 7 | [Qwen/Qwen3.5-0.8B-Base](https://huggingface.co/Qwen/Qwen3.5-0.8B-Base) | 4,797 | 391 | 3,148 | 2,082 / 1,246 / 1,453 / 14 | Qwen3.5 |
+| 8 | [Qwen/Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B) | 24,097 | 2,038 | 2,844 | 12,811 / 7,204 / 3,588 / 492 | Qwen2.5 |
+| 9 | [Qwen/Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B) | 4,138 | 2,770 | 2,715 | 1,794 / 1,131 / 1,199 / 12 | Qwen3.5 |
+| 10 | [Qwen/Qwen2.5-1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B) | 12,398 | 1,129 | 2,324 | 5,589 / 4,647 / 2,005 / 157 | Qwen2.5 |
+| 11 | [Qwen/Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base) | 10,955 | 978 | 2,302 | 5,472 / 3,320 / 2,054 / 78 | Qwen3 |
+| 12 | [Qwen/Qwen3.5-2B-Base](https://huggingface.co/Qwen/Qwen3.5-2B-Base) | 3,798 | 263 | 2,190 | 1,610 / 1,043 / 1,132 / 10 | Qwen3.5 |
+| 13 | [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | 15,495 | 7,213 | 2,054 | 9,184 / 4,242 / 1,730 / 337 | Qwen2.5 |
+| 14 | [Qwen/Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) | 3,389 | 2,215 | 1,934 | 1,395 / 969 / 1,013 / 9 | Qwen3.5 |
+| 15 | [Qwen/Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base) | 7,579 | 1,082 | 1,836 | 4,141 / 1,311 / 2,061 / 56 | Qwen3 |
+| 16 | [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) | 12,017 | 9,557 | 1,820 | 3,760 / 6,779 / 1,248 / 86 | Qwen3 |
+| 17 | [Qwen/Qwen3-1.7B-Base](https://huggingface.co/Qwen/Qwen3-1.7B-Base) | 6,142 | 787 | 1,793 | 3,091 / 1,505 / 1,452 / 19 | Qwen3 |
+| 18 | [thinkingmachines/Inkling-2-Mini-Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base) | 1,736 | 24 | 1,736 | 366 / 336 / 1,013 / 13 | inkling-2 |
+| 19 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 1,712 | 1,155 | 1,712 | 359 / 331 / 1,001 / 13 | inkling-2 |
+| 20 | [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | 8,868 | 5,825 | 1,604 | 3,992 / 3,059 / 1,712 / 74 | Qwen3 |
+| 21 | [Qwen/Qwen3-4B-Base](https://huggingface.co/Qwen/Qwen3-4B-Base) | 7,632 | 866 | 1,566 | 3,822 / 1,911 / 1,789 / 84 | Qwen3 |
+| 22 | [Qwen/Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) | 6,872 | 4,815 | 1,527 | 3,115 / 2,617 / 1,031 / 109 | Qwen2.5 |
+| 23 | [google/gemma-4-E4B](https://huggingface.co/google/gemma-4-E4B) | 3,513 | 282 | 1,493 | 1,189 / 908 / 1,399 / 16 | Gemma 4 |
+| 24 | [Qwen/Qwen2.5-0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B) | 10,528 | 1,563 | 1,467 | 6,313 / 2,656 / 1,492 / 59 | Qwen2.5 |
+| 25 | [Qwen/Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) | 4,987 | 3,409 | 1,439 | 2,266 / 1,354 / 1,278 / 14 | Qwen3 |
 
 ## Finetunes only
 
@@ -120,31 +120,31 @@ Adapters and quantizations inflate the all-time table (tens of thousands of auto
 
 | # | Model | Descendants | Direct | Last 90d | Finetune / adapter / quantized / merge | Family |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [distilbert/distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) | 14,044 | 13,658 | 750 | 13,459 / 414 / 170 / 1 | DistilBERT |
-| 2 | [Qwen/Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B) | 24,064 | 2,047 | 2,830 | 12,788 / 7,201 / 3,583 / 492 | Qwen2.5 |
-| 3 | [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B) | 21,901 | 3,242 | 1,391 | 9,578 / 6,290 / 5,201 / 832 | Llama 3.1 |
-| 4 | [HuggingFaceTB/SmolLM2-360M](https://huggingface.co/HuggingFaceTB/SmolLM2-360M) | 10,511 | 219 | 1,390 | 9,424 / 687 / 395 / 5 | SmolLM2 |
-| 5 | [HuggingFaceTB/SmolLM2-360M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct) | 10,023 | 472 | 1,345 | 9,248 / 451 / 319 / 5 | SmolLM2 |
-| 6 | [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | 15,463 | 7,202 | 2,035 | 9,158 / 4,240 / 1,728 / 337 | Qwen2.5 |
-| 7 | [HuggingFaceTB/SmolVLM-500M-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct) | 9,198 | 96 | 1,166 | 8,948 / 181 / 69 / 0 | SmolLM2 |
-| 8 | [HuggingFaceTB/SmolVLM2-500M-Video-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct) | 9,093 | 150 | 1,147 | 8,913 / 148 / 32 / 0 | SmolLM2 |
-| 9 | [lerobot/smolvla_base](https://huggingface.co/lerobot/smolvla_base) | 8,938 | 8,823 | 1,115 | 8,800 / 130 / 8 / 0 | SmolLM2 |
+| 1 | [distilbert/distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) | 14,053 | 13,667 | 751 | 13,464 / 415 / 173 / 1 | DistilBERT |
+| 2 | [Qwen/Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B) | 24,097 | 2,038 | 2,844 | 12,811 / 7,204 / 3,588 / 492 | Qwen2.5 |
+| 3 | [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B) | 21,926 | 3,245 | 1,414 | 9,584 / 6,300 / 5,203 / 832 | Llama 3.1 |
+| 4 | [HuggingFaceTB/SmolLM2-360M](https://huggingface.co/HuggingFaceTB/SmolLM2-360M) | 10,522 | 220 | 1,390 | 9,431 / 689 / 397 / 5 | SmolLM2 |
+| 5 | [HuggingFaceTB/SmolLM2-360M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct) | 10,033 | 475 | 1,344 | 9,255 / 452 / 321 / 5 | SmolLM2 |
+| 6 | [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | 15,495 | 7,213 | 2,054 | 9,184 / 4,242 / 1,730 / 337 | Qwen2.5 |
+| 7 | [HuggingFaceTB/SmolVLM-500M-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct) | 9,202 | 96 | 1,162 | 8,952 / 181 / 69 / 0 | SmolLM2 |
+| 8 | [HuggingFaceTB/SmolVLM2-500M-Video-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct) | 9,097 | 150 | 1,144 | 8,917 / 148 / 32 / 0 | SmolLM2 |
+| 9 | [lerobot/smolvla_base](https://huggingface.co/lerobot/smolvla_base) | 8,942 | 8,827 | 1,112 | 8,804 / 130 / 8 / 0 | SmolLM2 |
 | 10 | [google-bert/bert-base-uncased](https://huggingface.co/google-bert/bert-base-uncased) | 7,781 | 7,537 | 425 | 7,534 / 151 / 89 / 7 | BERT |
-| 11 | [meta-llama/Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | 15,460 | 7,572 | 1,112 | 6,914 / 4,212 / 3,636 / 698 | Llama 3.1 |
-| 12 | [Qwen/Qwen2.5-0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B) | 10,485 | 1,560 | 1,441 | 6,308 / 2,641 / 1,477 / 59 | Qwen2.5 |
-| 13 | [Qwen/Qwen2.5-1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B) | 12,358 | 1,128 | 2,292 | 5,567 / 4,633 / 2,001 / 157 | Qwen2.5 |
-| 14 | [Qwen/Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base) | 10,940 | 977 | 2,295 | 5,503 / 3,313 / 2,045 / 78 | Qwen3 |
-| 15 | [unsloth/Qwen2.5-7B-Instruct](https://huggingface.co/unsloth/Qwen2.5-7B-Instruct) | 5,933 | 5,882 | 822 | 5,099 / 795 / 37 / 2 | Qwen2.5 |
-| 16 | [FacebookAI/xlm-roberta-base](https://huggingface.co/FacebookAI/xlm-roberta-base) | 4,948 | 4,574 | 274 | 4,721 / 83 / 143 / 0 | XLM-RoBERTa |
-| 17 | [meta-llama/Llama-3.2-3B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) | 8,224 | 4,207 | 1,094 | 4,592 / 1,703 / 1,819 / 110 | Llama 3.2 |
-| 18 | [google/gemma-3-4b-pt](https://huggingface.co/google/gemma-3-4b-pt) | 7,124 | 421 | 664 | 4,574 / 1,276 / 1,259 / 15 | Gemma 3 |
-| 19 | [openai/whisper-small](https://huggingface.co/openai/whisper-small) | 4,998 | 4,608 | 432 | 4,224 / 383 / 391 / 0 | Whisper |
-| 20 | [meta-llama/Meta-Llama-3-8B](https://huggingface.co/meta-llama/Meta-Llama-3-8B) | 10,241 | 1,740 | 96 | 4,215 / 2,078 / 2,974 / 974 | Llama 3 |
-| 21 | [Qwen/Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base) | 7,553 | 1,080 | 1,824 | 4,137 / 1,305 / 2,055 / 56 | Qwen3 |
-| 22 | [Qwen/Qwen2.5-3B](https://huggingface.co/Qwen/Qwen2.5-3B) | 9,174 | 1,166 | 1,228 | 4,124 / 3,373 / 1,615 / 62 | Qwen2.5 |
+| 11 | [meta-llama/Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | 15,484 | 7,596 | 1,133 | 6,920 / 4,222 / 3,637 / 698 | Llama 3.1 |
+| 12 | [Qwen/Qwen2.5-0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B) | 10,528 | 1,563 | 1,467 | 6,313 / 2,656 / 1,492 / 59 | Qwen2.5 |
+| 13 | [Qwen/Qwen2.5-1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B) | 12,398 | 1,129 | 2,324 | 5,589 / 4,647 / 2,005 / 157 | Qwen2.5 |
+| 14 | [Qwen/Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base) | 10,955 | 978 | 2,302 | 5,472 / 3,320 / 2,054 / 78 | Qwen3 |
+| 15 | [unsloth/Qwen2.5-7B-Instruct](https://huggingface.co/unsloth/Qwen2.5-7B-Instruct) | 5,955 | 5,904 | 843 | 5,121 / 795 / 37 / 2 | Qwen2.5 |
+| 16 | [FacebookAI/xlm-roberta-base](https://huggingface.co/FacebookAI/xlm-roberta-base) | 4,948 | 4,574 | 273 | 4,721 / 83 / 143 / 0 | XLM-RoBERTa |
+| 17 | [meta-llama/Llama-3.2-3B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) | 8,229 | 4,211 | 1,092 | 4,590 / 1,706 / 1,818 / 110 | Llama 3.2 |
+| 18 | [google/gemma-3-4b-pt](https://huggingface.co/google/gemma-3-4b-pt) | 7,138 | 427 | 675 | 4,583 / 1,278 / 1,262 / 15 | Gemma 3 |
+| 19 | [openai/whisper-small](https://huggingface.co/openai/whisper-small) | 4,998 | 4,604 | 435 | 4,221 / 384 / 393 / 0 | Whisper |
+| 20 | [meta-llama/Meta-Llama-3-8B](https://huggingface.co/meta-llama/Meta-Llama-3-8B) | 10,235 | 1,734 | 90 | 4,209 / 2,078 / 2,974 / 974 | Llama 3 |
+| 21 | [Qwen/Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base) | 7,579 | 1,082 | 1,836 | 4,141 / 1,311 / 2,061 / 56 | Qwen3 |
+| 22 | [Qwen/Qwen2.5-3B](https://huggingface.co/Qwen/Qwen2.5-3B) | 9,184 | 1,170 | 1,225 | 4,127 / 3,374 / 1,620 / 62 | Qwen2.5 |
 | 23 | [aubmindlab/bert-base-arabertv02](https://huggingface.co/aubmindlab/bert-base-arabertv02) | 4,126 | 4,069 | 22 | 4,113 / 5 / 8 / 0 | BERT |
-| 24 | [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | 8,854 | 5,811 | 1,594 | 4,023 / 3,053 / 1,703 / 74 | Qwen3 |
-| 25 | [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) | 12,004 | 9,548 | 1,822 | 3,898 / 6,776 / 1,244 / 86 | Qwen3 |
+| 24 | [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | 8,868 | 5,825 | 1,604 | 3,992 / 3,059 / 1,712 / 74 | Qwen3 |
+| 25 | [Qwen/Qwen3-4B-Base](https://huggingface.co/Qwen/Qwen3-4B-Base) | 7,632 | 866 | 1,566 | 3,822 / 1,911 / 1,789 / 84 | Qwen3 |
 
 ## Families
 
@@ -154,31 +154,31 @@ Roots grouped by series name across organizations (so `unsloth/Llama-3.1-8B` re-
 
 | # | Family | Descendants | Last 90d | Roots | Finetune / adapter / quantized / merge | Biggest root |
 |---:|---|---:|---:|---:|---|---|
-| 1 | **Qwen2.5** | 74,975 | 9,059 | 729 | 36,217 / 21,779 / 15,474 / 1,505 | [Qwen/Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B) |
+| 1 | **Qwen2.5** | 75,128 | 9,132 | 732 | 36,278 / 21,815 / 15,516 / 1,505 | [Qwen/Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B) |
 | 2 | **Qwen1.5** | 71,031 | 17 | 45 | 224 / 70,433 / 358 / 16 | [Qwen/Qwen1.5-0.5B](https://huggingface.co/Qwen/Qwen1.5-0.5B) |
-| 3 | **Qwen3** | 61,366 | 11,904 | 689 | 27,132 / 19,244 / 14,538 / 450 | [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) |
-| 4 | **FLUX.1** | 44,144 | 232 | 16 | 795 / 43,128 / 204 / 17 | [black-forest-labs/FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) |
-| 5 | **Gemma 1** | 37,086 | 64 | 185 | 1,750 / 34,371 / 897 / 68 | [google/gemma-2b](https://huggingface.co/google/gemma-2b) |
-| 6 | **Mistral** | 36,418 | 920 | 592 | 10,630 / 11,313 / 11,759 / 2,700 | [mistralai/Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) |
-| 7 | **Qwen3.5** | 29,970 | 15,555 | 177 | 12,059 / 6,913 / 10,690 / 307 | [Qwen/Qwen3.5-9B-Base](https://huggingface.co/Qwen/Qwen3.5-9B-Base) |
-| 8 | **Llama 3.1** | 28,533 | 1,512 | 237 | 11,107 / 7,185 / 8,321 / 1,920 | [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B) |
+| 3 | **Qwen3** | 61,493 | 11,954 | 692 | 26,888 / 19,281 / 14,561 / 450 | [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) |
+| 4 | **FLUX.1** | 44,144 | 230 | 16 | 795 / 43,128 / 204 / 17 | [black-forest-labs/FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) |
+| 5 | **Gemma 1** | 37,089 | 66 | 185 | 1,750 / 34,371 / 900 / 68 | [google/gemma-2b](https://huggingface.co/google/gemma-2b) |
+| 6 | **Mistral** | 36,432 | 927 | 596 | 10,626 / 11,315 / 11,772 / 2,700 | [mistralai/Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) |
+| 7 | **Qwen3.5** | 30,232 | 15,756 | 177 | 12,113 / 7,023 / 10,749 / 307 | [Qwen/Qwen3.5-9B-Base](https://huggingface.co/Qwen/Qwen3.5-9B-Base) |
+| 8 | **Llama 3.1** | 28,558 | 1,535 | 237 | 11,112 / 7,195 / 8,323 / 1,920 | [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B) |
 | 9 | **Llama 3** | 24,231 | 395 | 547 | 8,134 / 5,884 / 7,766 / 2,447 | [meta-llama/Meta-Llama-3-8B](https://huggingface.co/meta-llama/Meta-Llama-3-8B) |
-| 10 | **BERT** | 23,951 | 1,092 | 310 | 23,000 / 570 / 373 / 8 | [google-bert/bert-base-uncased](https://huggingface.co/google-bert/bert-base-uncased) |
-| 11 | **Llama 3.2** | 22,175 | 1,748 | 513 | 10,567 / 5,835 / 5,217 / 556 | [meta-llama/Llama-3.2-3B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) |
-| 12 | **Gemma 3** | 19,166 | 1,668 | 151 | 10,714 / 3,604 / 4,629 / 219 | [google/gemma-3-4b-pt](https://huggingface.co/google/gemma-3-4b-pt) |
-| 13 | **Stable Diffusion** | 18,292 | 663 | 32 | 3,452 / 14,638 / 126 / 76 | [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
-| 14 | **Whisper** | 16,713 | 1,973 | 215 | 12,182 / 2,427 / 2,097 / 7 | [openai/whisper-small](https://huggingface.co/openai/whisper-small) |
-| 15 | **DistilBERT** | 15,682 | 838 | 81 | 14,848 / 514 / 319 / 1 | [distilbert/distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) |
-| 16 | **Gemma 4** | 15,422 | 6,273 | 205 | 4,755 / 2,816 / 7,601 / 250 | [google/gemma-4-E4B](https://huggingface.co/google/gemma-4-E4B) |
-| 17 | **SmolLM2** | 14,766 | 1,952 | 62 | 11,680 / 1,775 / 1,293 / 18 | [HuggingFaceTB/SmolLM2-360M](https://huggingface.co/HuggingFaceTB/SmolLM2-360M) |
-| 18 | **Gemma 2** | 12,515 | 345 | 230 | 5,162 / 3,286 / 3,133 / 934 | [google/gemma-2-9b](https://huggingface.co/google/gemma-2-9b) |
-| 19 | **Llama 2** | 11,804 | 370 | 414 | 3,077 / 7,123 / 1,391 / 213 | [meta-llama/Llama-2-7b-hf](https://huggingface.co/meta-llama/Llama-2-7b-hf) |
-| 20 | **Qwen2** | 10,892 | 177 | 165 | 3,211 / 6,075 / 1,518 / 88 | [Qwen/Qwen2-0.5B](https://huggingface.co/Qwen/Qwen2-0.5B) |
-| 21 | **Qwen3.8** | 10,152 | 6,815 | 78 | 2,294 / 823 / 6,883 / 152 | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) |
-| 22 | **DeepSeek-R1** | 9,306 | 780 | 134 | 2,989 / 1,728 / 3,738 / 851 | [deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B) |
-| 23 | **Qwen3.6** | 6,772 | 1,528 | 57 | 1,396 / 1,279 / 3,995 / 95 | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
-| 24 | **XLM-RoBERTa** | 6,693 | 478 | 49 | 6,325 / 148 / 219 / 0 | [FacebookAI/xlm-roberta-base](https://huggingface.co/FacebookAI/xlm-roberta-base) |
-| 25 | **ViT** | 6,236 | 197 | 89 | 5,310 / 754 / 172 / 0 | [google/vit-base-patch16-224-in21k](https://huggingface.co/google/vit-base-patch16-224-in21k) |
+| 10 | **BERT** | 23,958 | 1,099 | 310 | 23,006 / 570 / 374 / 8 | [google-bert/bert-base-uncased](https://huggingface.co/google-bert/bert-base-uncased) |
+| 11 | **Llama 3.2** | 22,177 | 1,734 | 514 | 10,563 / 5,839 / 5,213 / 556 | [meta-llama/Llama-3.2-3B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) |
+| 12 | **Gemma 3** | 19,195 | 1,682 | 151 | 10,729 / 3,611 / 4,635 / 219 | [google/gemma-3-4b-pt](https://huggingface.co/google/gemma-3-4b-pt) |
+| 13 | **Stable Diffusion** | 18,295 | 666 | 32 | 3,452 / 14,638 / 129 / 76 | [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
+| 14 | **Whisper** | 16,748 | 1,998 | 216 | 12,207 / 2,428 / 2,104 / 7 | [openai/whisper-small](https://huggingface.co/openai/whisper-small) |
+| 15 | **DistilBERT** | 15,695 | 842 | 81 | 14,855 / 515 / 324 / 1 | [distilbert/distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) |
+| 16 | **Gemma 4** | 15,505 | 6,340 | 214 | 4,754 / 2,826 / 7,653 / 251 | [google/gemma-4-E4B](https://huggingface.co/google/gemma-4-E4B) |
+| 17 | **SmolLM2** | 14,778 | 1,951 | 63 | 11,688 / 1,777 / 1,295 / 18 | [HuggingFaceTB/SmolLM2-360M](https://huggingface.co/HuggingFaceTB/SmolLM2-360M) |
+| 18 | **Gemma 2** | 12,530 | 362 | 230 | 5,176 / 3,287 / 3,133 / 934 | [google/gemma-2-9b](https://huggingface.co/google/gemma-2-9b) |
+| 19 | **Llama 2** | 11,812 | 382 | 415 | 3,085 / 7,123 / 1,391 / 213 | [meta-llama/Llama-2-7b-hf](https://huggingface.co/meta-llama/Llama-2-7b-hf) |
+| 20 | **Qwen2** | 10,896 | 182 | 165 | 3,210 / 6,078 / 1,520 / 88 | [Qwen/Qwen2-0.5B](https://huggingface.co/Qwen/Qwen2-0.5B) |
+| 21 | **Qwen3.8** | 10,211 | 6,800 | 78 | 2,269 / 831 / 6,921 / 152 | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) |
+| 22 | **DeepSeek-R1** | 9,327 | 798 | 134 | 3,000 / 1,729 / 3,743 / 851 | [deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B) |
+| 23 | **Qwen3.6** | 6,779 | 1,524 | 57 | 1,358 / 1,281 / 3,996 / 95 | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
+| 24 | **XLM-RoBERTa** | 6,699 | 483 | 49 | 6,325 / 154 / 219 / 0 | [FacebookAI/xlm-roberta-base](https://huggingface.co/FacebookAI/xlm-roberta-base) |
+| 25 | **ViT** | 6,237 | 195 | 89 | 5,311 / 754 / 172 / 0 | [google/vit-base-patch16-224-in21k](https://huggingface.co/google/vit-base-patch16-224-in21k) |
 
 ## Organizations
 
@@ -186,21 +186,21 @@ Descendants of every root owned by the organization, deduplicated. [Full table �
 
 | # | Organization | Descendants of its roots | Last 90d | Roots | Biggest root |
 |---:|---|---:|---:|---:|---|
-| 1 | [Qwen](https://huggingface.co/Qwen) | 268,173 | 51,116 | 151 | [Qwen/Qwen1.5-0.5B](https://huggingface.co/Qwen/Qwen1.5-0.5B) |
-| 2 | [google](https://huggingface.co/google) | 98,553 | 10,491 | 341 | [google/gemma-2b](https://huggingface.co/google/gemma-2b) |
-| 3 | [meta-llama](https://huggingface.co/meta-llama) | 70,344 | 3,876 | 51 | [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B) |
-| 4 | [black-forest-labs](https://huggingface.co/black-forest-labs) | 46,417 | 845 | 21 | [black-forest-labs/FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) |
-| 5 | [mistralai](https://huggingface.co/mistralai) | 33,247 | 1,675 | 35 | [mistralai/Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) |
-| 6 | [unsloth](https://huggingface.co/unsloth) | 24,155 | 216 | 273 | [unsloth/llama-3-8b-Instruct-bnb-4bit](https://huggingface.co/unsloth/llama-3-8b-Instruct-bnb-4bit) |
-| 7 | [microsoft](https://huggingface.co/microsoft) | 23,086 | 1,337 | 261 | [microsoft/Phi-3-mini-4k-instruct](https://huggingface.co/microsoft/Phi-3-mini-4k-instruct) |
-| 8 | [openai](https://huggingface.co/openai) | 20,789 | 2,523 | 21 | [openai/whisper-small](https://huggingface.co/openai/whisper-small) |
-| 9 | [facebook](https://huggingface.co/facebook) | 18,950 | 1,773 | 537 | [facebook/wav2vec2-base](https://huggingface.co/facebook/wav2vec2-base) |
-| 10 | [distilbert](https://huggingface.co/distilbert) | 18,066 | 966 | 9 | [distilbert/distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) |
-| 11 | [HuggingFaceTB](https://huggingface.co/HuggingFaceTB) | 17,547 | 2,191 | 29 | [HuggingFaceTB/SmolLM2-360M](https://huggingface.co/HuggingFaceTB/SmolLM2-360M) |
-| 12 | [stabilityai](https://huggingface.co/stabilityai) | 15,478 | 420 | 73 | [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
-| 13 | [deepseek-ai](https://huggingface.co/deepseek-ai) | 15,439 | 2,203 | 81 | [deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B) |
-| 14 | [google-bert](https://huggingface.co/google-bert) | 15,128 | 581 | 12 | [google-bert/bert-base-uncased](https://huggingface.co/google-bert/bert-base-uncased) |
-| 15 | [FacebookAI](https://huggingface.co/FacebookAI) | 10,391 | 658 | 19 | [FacebookAI/xlm-roberta-base](https://huggingface.co/FacebookAI/xlm-roberta-base) |
+| 1 | [Qwen](https://huggingface.co/Qwen) | 268,906 | 51,549 | 151 | [Qwen/Qwen1.5-0.5B](https://huggingface.co/Qwen/Qwen1.5-0.5B) |
+| 2 | [google](https://huggingface.co/google) | 98,714 | 10,605 | 342 | [google/gemma-2b](https://huggingface.co/google/gemma-2b) |
+| 3 | [meta-llama](https://huggingface.co/meta-llama) | 70,377 | 3,902 | 51 | [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B) |
+| 4 | [black-forest-labs](https://huggingface.co/black-forest-labs) | 46,422 | 841 | 21 | [black-forest-labs/FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) |
+| 5 | [mistralai](https://huggingface.co/mistralai) | 33,445 | 1,867 | 37 | [mistralai/Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) |
+| 6 | [unsloth](https://huggingface.co/unsloth) | 24,153 | 209 | 273 | [unsloth/llama-3-8b-Instruct-bnb-4bit](https://huggingface.co/unsloth/llama-3-8b-Instruct-bnb-4bit) |
+| 7 | [microsoft](https://huggingface.co/microsoft) | 23,099 | 1,339 | 261 | [microsoft/Phi-3-mini-4k-instruct](https://huggingface.co/microsoft/Phi-3-mini-4k-instruct) |
+| 8 | [openai](https://huggingface.co/openai) | 20,820 | 2,548 | 21 | [openai/whisper-small](https://huggingface.co/openai/whisper-small) |
+| 9 | [facebook](https://huggingface.co/facebook) | 18,972 | 1,805 | 537 | [facebook/wav2vec2-base](https://huggingface.co/facebook/wav2vec2-base) |
+| 10 | [distilbert](https://huggingface.co/distilbert) | 18,077 | 969 | 9 | [distilbert/distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) |
+| 11 | [HuggingFaceTB](https://huggingface.co/HuggingFaceTB) | 17,560 | 2,187 | 29 | [HuggingFaceTB/SmolLM2-360M](https://huggingface.co/HuggingFaceTB/SmolLM2-360M) |
+| 12 | [deepseek-ai](https://huggingface.co/deepseek-ai) | 15,515 | 2,270 | 81 | [deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B) |
+| 13 | [stabilityai](https://huggingface.co/stabilityai) | 15,483 | 424 | 73 | [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
+| 14 | [google-bert](https://huggingface.co/google-bert) | 15,131 | 584 | 12 | [google-bert/bert-base-uncased](https://huggingface.co/google-bert/bert-base-uncased) |
+| 15 | [FacebookAI](https://huggingface.co/FacebookAI) | 10,398 | 663 | 19 | [FacebookAI/xlm-roberta-base](https://huggingface.co/FacebookAI/xlm-roberta-base) |
 
 ## How it works
 
@@ -215,7 +215,7 @@ Descendants of every root owned by the organization, deduplicated. [Full table �
 
 - **Declared ancestry only.** 30% of models declare a base. Untagged re-uploads and GGUF conversions without metadata are invisible, so every number is a floor.
 - **Activity, not quality.** A base with 30,000 adapters was mostly a tutorial default. Read the finetune-only and 90-day tables alongside the all-time one.
-- **Ghost parents.** 5,265 referenced bases are no longer public. They stay in the tree, marked †.
+- **Ghost parents.** 5,300 referenced bases are no longer public. They stay in the tree, marked †.
 - **Families are heuristic.** Series detection is a regex over names. Fix a wrong grouping by editing `data/families.yaml`.
 
 ## Data files
@@ -247,4 +247,4 @@ uv run pytest
 
 Code MIT. Generated data CC BY 4.0, derived from Hub metadata via `cfahlgren1/hub-stats` (Apache-2.0).
 
-*Generated 2026-12-18.*
+*Generated 2026-12-19.*
