@@ -23,8 +23,24 @@ jobs:
       - name: Download the Hub dump
         run: |
           mkdir -p .cache/hub-stats
-          curl -sSL --retry 3 -o .cache/hub-stats/models.parquet \
-            "https://huggingface.co/datasets/cfahlgren1/hub-stats/resolve/main/models.parquet"
+          url="https://huggingface.co/datasets/cfahlgren1/hub-stats/resolve/main/models.parquet"
+          dest=".cache/hub-stats/models.parquet"
+          tmp=$(mktemp "${dest}.XXXXXX")
+          trap 'rm -f "$tmp"' EXIT
+
+          for attempt in 1 2 3; do
+            # Only replace the dump once Polars can read its metadata and required columns.
+            if curl --fail --location --silent --show-error --connect-timeout 30 --max-time 600 \
+              --output "$tmp" "$url" &&
+              uv run python -c 'import sys; import polars as pl; from modeltree.fetch import COLUMNS; pl.scan_parquet(sys.argv[1]).select(COLUMNS).collect_schema()' "$tmp"; then
+              mv -f -- "$tmp" "$dest"
+              exit 0
+            fi
+            echo "Hub dump download or Parquet validation failed (attempt $attempt/3)." >&2
+            if [ "$attempt" -lt 3 ]; then sleep "$((attempt * 5))"; fi
+          done
+          echo "::error::Could not download a valid Hub Parquet dump after 3 attempts."
+          exit 1
       - run: uv run python scripts/build.py all --source .cache/hub-stats/models.parquet --date "$(date -u +%F)"
       - run: uv run python scripts/build.py check
       - name: Publish the full graph and the galaxy as release assets
